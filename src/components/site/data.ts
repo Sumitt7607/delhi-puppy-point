@@ -55,7 +55,7 @@ export const puppies: Puppy[] = [
     status: "Available",
     badge: "Most Popular",
     desc: "Affectionate, intelligent, and loyal — the perfect family companion.",
-    chatUrl: "https://wa.me/919870166623?text=Hi!%20I%20am%20interested%20in%20a%20Golden%20Retriever%20puppy.",
+    chatUrl: "https://wa.me/919311131742?text=Hi!%20I%20am%20interested%20in%20a%20Golden%20Retriever%20puppy.",
   },
   {
     id: 2,
@@ -66,7 +66,7 @@ export const puppies: Puppy[] = [
     status: "Available",
     badge: "Family Friendly",
     desc: "Outgoing, playful, and gentle — excellent with children.",
-    chatUrl: "https://wa.me/919870166623?text=Hi!%20I%20am%20interested%20in%20a%20Labrador%20puppy.",
+    chatUrl: "https://wa.me/919311131742?text=Hi!%20I%20am%20interested%20in%20a%20Labrador%20puppy.",
   },
   {
     id: 3,
@@ -77,7 +77,7 @@ export const puppies: Puppy[] = [
     status: "Available",
     badge: "Apartment Favorite",
     desc: "Charming, lively, and affectionate — perfect lap dog for apartments.",
-    chatUrl: "https://wa.me/919870166623?text=Hi!%20I%20am%20interested%20in%20a%20Shih%20Tzu%20puppy.",
+    chatUrl: "https://wa.me/919311131742?text=Hi!%20I%20am%20interested%20in%20a%20Shih%20Tzu%20puppy.",
   },
   {
     id: 4,
@@ -88,7 +88,7 @@ export const puppies: Puppy[] = [
     status: "Available",
     badge: "Fluffy & Tiny",
     desc: "Tiny, fluffy, and full of personality — a lively companion.",
-    chatUrl: "https://wa.me/919870166623?text=Hi!%20I%20am%20interested%20in%20a%20Pomeranian%20puppy.",
+    chatUrl: "https://wa.me/919311131742?text=Hi!%20I%20am%20interested%20in%20a%20Pomeranian%20puppy.",
   },
   {
     id: 5,
@@ -99,7 +99,7 @@ export const puppies: Puppy[] = [
     status: "Available",
     badge: "Loyal Protector",
     desc: "Confident, courageous, and highly trainable loyal protectors.",
-    chatUrl: "https://wa.me/919870166623?text=Hi!%20I%20am%20interested%20in%20a%20German%20Shepherd%20puppy.",
+    chatUrl: "https://wa.me/919311131742?text=Hi!%20I%20am%20interested%20in%20a%20German%20Shepherd%20puppy.",
   },
   {
     id: 6,
@@ -110,7 +110,7 @@ export const puppies: Puppy[] = [
     status: "Available",
     badge: "Merry & Active",
     desc: "Curious, friendly, and merry — a great active family pet.",
-    chatUrl: "https://wa.me/919870166623?text=Hi!%20I%20am%20interested%20in%20a%20Beagle%20puppy.",
+    chatUrl: "https://wa.me/919311131742?text=Hi!%20I%20am%20interested%20in%20a%20Beagle%20puppy.",
   },
   {
     id: 7,
@@ -121,7 +121,7 @@ export const puppies: Puppy[] = [
     status: "Available",
     badge: "Blue Eyes",
     desc: "Stunningly beautiful, social, and energetic adventure companion.",
-    chatUrl: "https://wa.me/919870166623?text=Hi!%20I%20am%20interested%20in%20a%20Siberian%20Husky%20puppy.",
+    chatUrl: "https://wa.me/919311131742?text=Hi!%20I%20am%20interested%20in%20a%20Siberian%20Husky%20puppy.",
   },
   {
     id: 8,
@@ -132,7 +132,7 @@ export const puppies: Puppy[] = [
     status: "Available",
     badge: "Charming & Cute",
     desc: "Charming, mischievous, and loving small companion.",
-    chatUrl: "https://wa.me/919870166623?text=Hi!%20I%20am%20interested%20in%20a%20Pug%20puppy.",
+    chatUrl: "https://wa.me/919311131742?text=Hi!%20I%20am%20interested%20in%20a%20Pug%20puppy.",
   },
   {
     id: 9,
@@ -143,7 +143,7 @@ export const puppies: Puppy[] = [
     status: "Available",
     badge: "City Living",
     desc: "Playful, adaptable, and low-maintenance — ideal for city living.",
-    chatUrl: "https://wa.me/919870166623?text=Hi!%20I%20am%20interested%20in%20a%20French%20Bulldog%20puppy.",
+    chatUrl: "https://wa.me/919311131742?text=Hi!%20I%20am%20interested%20in%20a%20French%20Bulldog%20puppy.",
   },
   {
     id: 10,
@@ -154,7 +154,7 @@ export const puppies: Puppy[] = [
     status: "Available",
     badge: "Gentle & Glamorous",
     desc: "Gentle, trusting, and devoted — a glamorous yet friendly companion.",
-    chatUrl: "https://wa.me/919870166623?text=Hi!%20I%20am%20interested%20in%20a%20Maltese%20puppy.",
+    chatUrl: "https://wa.me/919311131742?text=Hi!%20I%20am%20interested%20in%20a%20Maltese%20puppy.",
   },
   {
     id: 11,
@@ -165,7 +165,7 @@ export const puppies: Puppy[] = [
     status: "Available",
     badge: "Bold & Spunky",
     desc: "Clever, curious, and spunky — a bold little dog with a big heart.",
-    chatUrl: "https://wa.me/919870166623?text=Hi!%20I%20am%20interested%20in%20a%20Dachshund%20puppy.",
+    chatUrl: "https://wa.me/919311131742?text=Hi!%20I%20am%20interested%20in%20a%20Dachshund%20puppy.",
   },
   {
     id: 12,
@@ -176,7 +176,7 @@ export const puppies: Puppy[] = [
     status: "Available",
     badge: "Sweet & Gentle",
     desc: "Sweet, gentle, and eager to please — wonderful with families.",
-    chatUrl: "https://wa.me/919870166623?text=Hi!%20I%20am%20interested%20in%20a%20Cocker%20Spaniel%20puppy.",
+    chatUrl: "https://wa.me/919311131742?text=Hi!%20I%20am%20interested%20in%20a%20Cocker%20Spaniel%20puppy.",
   },
   {
     id: 13,
@@ -187,7 +187,7 @@ export const puppies: Puppy[] = [
     status: "Available",
     badge: "Hypoallergenic",
     desc: "Hypoallergenic, loving, and super intelligent — a joyful companion.",
-    chatUrl: "https://wa.me/919870166623?text=Hi!%20I%20am%20interested%20in%20a%20Maltipoo%20puppy.",
+    chatUrl: "https://wa.me/919311131742?text=Hi!%20I%20am%20interested%20in%20a%20Maltipoo%20puppy.",
   },
   {
     id: 14,
@@ -198,7 +198,7 @@ export const puppies: Puppy[] = [
     status: "Available",
     badge: "Noble Guardian",
     desc: "Majestic, loyal, and powerful — a noble guardian breed with a lion-like mane.",
-    chatUrl: "https://wa.me/919870166623?text=Hi!%20I%20am%20interested%20in%20a%20Tibetan%20Mastiff%20puppy.",
+    chatUrl: "https://wa.me/919311131742?text=Hi!%20I%20am%20interested%20in%20a%20Tibetan%20Mastiff%20puppy.",
   },
   {
     id: 15,
@@ -209,7 +209,7 @@ export const puppies: Puppy[] = [
     status: "Available",
     badge: "Fluffy Cloud",
     desc: "Cheerful, gentle, and hypoallergenic — a fluffy cloud of joy and affection.",
-    chatUrl: "https://wa.me/919870166623?text=Hi!%20I%20am%20interested%20in%20a%20Bichon%20Fris%C3%A9%20puppy.",
+    chatUrl: "https://wa.me/919311131742?text=Hi!%20I%20am%20interested%20in%20a%20Bichon%20Fris%C3%A9%20puppy.",
   },
   {
     id: 16,
@@ -220,7 +220,7 @@ export const puppies: Puppy[] = [
     status: "Available",
     badge: "Highly Intelligent",
     desc: "Brilliant, elegant, and hypoallergenic — one of the most intelligent breeds.",
-    chatUrl: "https://wa.me/919870166623?text=Hi!%20I%20am%20interested%20in%20a%20Toy%20Poodle%20puppy.",
+    chatUrl: "https://wa.me/919311131742?text=Hi!%20I%20am%20interested%20in%20a%20Toy%20Poodle%20puppy.",
   },
   {
     id: 17,
@@ -231,7 +231,7 @@ export const puppies: Puppy[] = [
     status: "Available",
     badge: "Ultimate Lap Dog",
     desc: "Gentle, graceful, and sweet-tempered — the ultimate companion lap dog.",
-    chatUrl: "https://wa.me/919870166623?text=Hi!%20I%20am%20interested%20in%20a%20Cavalier%20King%20Charles%20Spaniel%20puppy.",
+    chatUrl: "https://wa.me/919311131742?text=Hi!%20I%20am%20interested%20in%20a%20Cavalier%20King%20Charles%20Spaniel%20puppy.",
   },
   {
     id: 18,
@@ -242,7 +242,7 @@ export const puppies: Puppy[] = [
     status: "Available",
     badge: "Devoted Guardian",
     desc: "Loyal, loving, and confident guardian — a devoted family protector.",
-    chatUrl: "https://wa.me/919870166623?text=Hi!%20I%20am%20interested%20in%20a%20Rottweiler%20puppy.",
+    chatUrl: "https://wa.me/919311131742?text=Hi!%20I%20am%20interested%20in%20a%20Rottweiler%20puppy.",
   },
   {
     id: 19,
@@ -253,7 +253,7 @@ export const puppies: Puppy[] = [
     status: "Available",
     badge: "Rare & Majestic",
     desc: "Strikingly beautiful, intelligent, and alert — a rare and loyal companion.",
-    chatUrl: "https://wa.me/919870166623?text=Hi!%20I%20am%20interested%20in%20a%20Black%20German%20Shepherd%20puppy.",
+    chatUrl: "https://wa.me/919311131742?text=Hi!%20I%20am%20interested%20in%20a%20Black%20German%20Shepherd%20puppy.",
   },
 ];
 
@@ -307,7 +307,7 @@ export const reviews = [
 export const faqs = [
   {
     q: "How do I choose and buy a puppy from Delhi Puppy Point?",
-    a: "You can browse our available puppies online or connect with our breed advisor on WhatsApp / Call (+91 98701 66623). We arrange a live WhatsApp video call so you can interact with the puppies in real-time. Once you pick your puppy, we prepare the health certificate and deliver safely to your doorstep anywhere in Delhi NCR.",
+    a: "You can browse our available puppies online or connect with our breed advisor on WhatsApp / Call (+91 93111 31742). We arrange a live WhatsApp video call so you can interact with the puppies in real-time. Once you pick your puppy, we prepare the health certificate and deliver safely to your doorstep anywhere in Delhi NCR.",
   },
   {
     q: "Are the puppies vaccinated and dewormed?",
@@ -323,7 +323,7 @@ export const faqs = [
   },
   {
     q: "Can I visit your facility in Delhi NCR in person?",
-    a: "Absolutely! We welcome prospective pet parents to visit our clean, hygienic kennel in South Delhi / Chattarpur by scheduling an appointment. Call or WhatsApp +91 98701 66623 to book a visit.",
+    a: "Absolutely! We welcome prospective pet parents to visit our clean, hygienic kennel in South Delhi / Chattarpur by scheduling an appointment. Call or WhatsApp +91 93111 31742 to book a visit.",
   },
   {
     q: "What starter kit and support do I receive with my puppy?",

@@ -150,7 +150,7 @@ function Index() {
           </div>
           <div className="flex items-center gap-3">
             <a
-              href="https://wa.me/919870166623?text=Hello%20Delhi%20Puppy%20Point%2C%20I%20would%20like%20to%20request%20a%20live%20WhatsApp%20video%20call%20to%20see%20available%20puppies."
+              href="https://wa.me/919311131742?text=Hello%20Delhi%20Puppy%20Point%2C%20I%20would%20like%20to%20request%20a%20live%20WhatsApp%20video%20call%20to%20see%20available%20puppies."
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-2.5 text-xs font-extrabold text-white shadow transition-transform hover:scale-105"
@@ -158,7 +158,7 @@ function Index() {
               <MessageCircle className="h-4 w-4" /> Live Video Call Now
             </a>
             <a
-              href="tel:+919870166623"
+              href="tel:+919311131742"
               className="inline-flex items-center gap-1.5 rounded-full border border-pink-deep bg-background px-4 py-2.5 text-xs font-extrabold text-pink-deep hover:bg-pink-soft"
             >
               <Phone className="h-3.5 w-3.5" /> Call Advisor
@@ -291,7 +291,7 @@ function Index() {
 
             <div className="mt-8 flex flex-wrap gap-4">
               <a
-                href="https://wa.me/919870166623?text=Hi%20Delhi%20Puppy%20Point%2C%20I%20want%20to%20know%20more%20about%20puppy%20health%20guarantee."
+                href="https://wa.me/919311131742?text=Hi%20Delhi%20Puppy%20Point%2C%20I%20want%20to%20know%20more%20about%20puppy%20health%20guarantee."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="rounded-full bg-pink-deep px-6 py-3 font-display text-xs sm:text-sm font-extrabold text-white shadow transition-all hover:bg-pink-deep/90"
@@ -463,7 +463,7 @@ function Index() {
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <a
-              href="https://wa.me/919870166623?text=Hello%20Delhi%20Puppy%20Point%2C%20I%20am%20ready%20to%20buy%20a%20puppy.%20Please%20guide%20me."
+              href="https://wa.me/919311131742?text=Hello%20Delhi%20Puppy%20Point%2C%20I%20am%20ready%20to%20buy%20a%20puppy.%20Please%20guide%20me."
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full bg-[#25D366] px-8 py-3.5 font-display text-sm font-black text-white shadow-lg transition-transform hover:scale-105"
@@ -471,10 +471,10 @@ function Index() {
               <MessageCircle className="h-5 w-5" /> WhatsApp Video & Booking
             </a>
             <a
-              href="tel:+919870166623"
+              href="tel:+919311131742"
               className="inline-flex items-center gap-2 rounded-full bg-ink px-8 py-3.5 font-display text-sm font-black text-white shadow-lg transition-transform hover:scale-105"
             >
-              <Phone className="h-5 w-5 text-lime" /> Call +91 98701 66623
+              <Phone className="h-5 w-5 text-lime" /> Call +91 93111 31742
             </a>
           </div>
         </div>

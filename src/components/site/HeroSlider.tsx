@@ -15,7 +15,7 @@ const slides = [
     title: "Live Video Verification Before You Choose",
     subtitle: "Schedule a live WhatsApp video call to see our litters playing before visiting. Golden Retrievers, Labradors, Shih Tzus, German Shepherds & Beagles ready now.",
     actionText: "Live Video on WhatsApp",
-    actionLink: "https://wa.me/919870166623?text=Hi%20Delhi%20Puppy%20Point%2C%20I%20am%20looking%20to%20adopt%20a%20puppy%20in%20Delhi%20NCR.%20Please%20share%20details.",
+    actionLink: "https://wa.me/919311131742?text=Hi%20Delhi%20Puppy%20Point%2C%20I%20am%20looking%20to%20adopt%20a%20puppy%20in%20Delhi%20NCR.%20Please%20share%20details.",
     isExternal: true,
   },
   {
@@ -147,11 +147,11 @@ export function HeroSlider() {
               )}
 
               <a
-                href="tel:+919870166623"
+                href="tel:+919311131742"
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-white/20 bg-black/40 px-5 sm:px-6 py-2.5 sm:py-3.5 font-display text-xs sm:text-sm font-bold text-white backdrop-blur-sm transition-all hover:bg-white/10 active:scale-95 text-center"
               >
                 <Phone className="h-4 w-4 text-lime shrink-0" />
-                <span>Call Now · +91 98701 66623</span>
+                <span>Call Now · +91 93111 31742</span>
               </a>
             </div>
           </div>

@@ -145,7 +145,7 @@ function Reviews() {
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-3">
             <a
-              href="https://wa.me/919870166623?text=Hi%20Delhi%20Puppy%20Point%2C%20I%20want%20to%20share%20an%20update%20of%20my%20puppy."
+              href="https://wa.me/919311131742?text=Hi%20Delhi%20Puppy%20Point%2C%20I%20want%20to%20share%20an%20update%20of%20my%20puppy."
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3 font-display text-xs sm:text-sm font-black text-white hover:bg-black"

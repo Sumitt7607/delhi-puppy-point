@@ -4,7 +4,7 @@ import type { Puppy } from "./data";
 export function ServiceCard({ service }: { service: Puppy }) {
   const whatsappUrl =
     service.chatUrl ||
-    `https://wa.me/919870166623?text=${encodeURIComponent(
+    `https://wa.me/919311131742?text=${encodeURIComponent(
       `Hi! I am interested in a ${service.name} puppy.`
     )}`;
 
@@ -52,7 +52,7 @@ export function ServiceCard({ service }: { service: Puppy }) {
           </a>
 
           <a
-            href="tel:+919870166623"
+            href="tel:+919311131742"
             className="flex items-center justify-center gap-1.5 rounded-full bg-pink-deep px-4 py-3 text-xs sm:text-sm font-extrabold text-white shadow-sm transition-all hover:bg-pink-deep/90 active:scale-95"
           >
             <Phone className="h-4 w-4 shrink-0" /> Call Now

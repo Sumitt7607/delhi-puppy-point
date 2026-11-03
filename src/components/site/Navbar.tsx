@@ -47,7 +47,7 @@ export function Navbar() {
 
         <div className="flex items-center gap-2">
           <a
-            href="https://wa.me/919870166623?text=Hi%20Delhi%20Puppy%20Point%2C%20I%20am%20looking%20to%20buy%20a%20healthy%20puppy%20in%20Delhi%20NCR.%20Please%20share%20available%20puppies."
+            href="https://wa.me/919311131742?text=Hi%20Delhi%20Puppy%20Point%2C%20I%20am%20looking%20to%20buy%20a%20healthy%20puppy%20in%20Delhi%20NCR.%20Please%20share%20available%20puppies."
             target="_blank"
             rel="noopener noreferrer"
             className="hidden items-center gap-1.5 rounded-full bg-[#25D366] px-4 py-2 text-xs font-extrabold text-white shadow-sm transition-all hover:bg-[#1ebe5d] sm:inline-flex"
@@ -56,10 +56,10 @@ export function Navbar() {
           </a>
 
           <a
-            href="tel:+919870166623"
+            href="tel:+919311131742"
             className="hidden items-center gap-2 rounded-full bg-lime px-4 py-2 text-xs font-extrabold text-ink shadow-[var(--shadow-soft)] transition-colors hover:bg-lime-dark sm:flex"
           >
-            <Phone className="h-3.5 w-3.5" /> +91 98701 66623
+            <Phone className="h-3.5 w-3.5" /> +91 93111 31742
           </a>
 
           <button
@@ -87,7 +87,7 @@ export function Navbar() {
           ))}
           <div className="mt-3 grid grid-cols-2 gap-2">
             <a
-              href="https://wa.me/919870166623?text=Hi%20Delhi%20Puppy%20Point%2C%20I%20want%20to%20inquire%20about%20puppies."
+              href="https://wa.me/919311131742?text=Hi%20Delhi%20Puppy%20Point%2C%20I%20want%20to%20inquire%20about%20puppies."
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-1.5 rounded-full bg-[#25D366] px-4 py-2.5 text-xs font-extrabold text-white"
@@ -95,7 +95,7 @@ export function Navbar() {
               <MessageCircle className="h-4 w-4" /> WhatsApp
             </a>
             <a
-              href="tel:+919870166623"
+              href="tel:+919311131742"
               className="flex items-center justify-center gap-2 rounded-full bg-lime px-4 py-2.5 text-xs font-extrabold text-ink"
             >
               <Phone className="h-4 w-4" /> Call Now

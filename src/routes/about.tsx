@@ -110,7 +110,7 @@ function About() {
 
           <div className="mt-8 flex flex-wrap gap-3">
             <a
-              href="https://wa.me/919870166623?text=Hi%20Delhi%20Puppy%20Point%2C%20I%20would%20like%20to%20visit%20your%20kennel."
+              href="https://wa.me/919311131742?text=Hi%20Delhi%20Puppy%20Point%2C%20I%20would%20like%20to%20visit%20your%20kennel."
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full bg-[#25D366] px-6 py-3 font-display text-xs sm:text-sm font-black text-white shadow hover:bg-[#1ebe5d]"

@@ -59,12 +59,12 @@ export function Footer() {
             </li>
             <li className="flex gap-2.5">
               <Phone className="mt-0.5 h-4 w-4 shrink-0 text-pink" />
-              <a href="tel:+919870166623" className="hover:text-white font-bold">+91 98701 66623</a>
+              <a href="tel:+919311131742" className="hover:text-white font-bold">+91 93111 31742</a>
             </li>
             <li className="flex gap-2.5">
               <MessageCircle className="mt-0.5 h-4 w-4 shrink-0 text-[#25D366]" />
               <a
-                href="https://wa.me/919870166623?text=Hi%20Delhi%20Puppy%20Point%2C%20I%20have%20an%20inquiry."
+                href="https://wa.me/919311131742?text=Hi%20Delhi%20Puppy%20Point%2C%20I%20have%20an%20inquiry."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-white"

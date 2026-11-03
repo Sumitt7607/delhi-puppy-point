@@ -185,7 +185,7 @@ function Services() {
                 Looking for Maltipoo, Chow Chow, Cocker Spaniel, or Great Dane? We source purebred litters from audited ethical breeders.
               </p>
               <a
-                href="https://wa.me/919870166623?text=Hi%20Delhi%20Puppy%20Point%2C%20I%20am%20looking%20for%20a%20specific%20breed."
+                href="https://wa.me/919311131742?text=Hi%20Delhi%20Puppy%20Point%2C%20I%20am%20looking%20for%20a%20specific%20breed."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-2 inline-flex items-center gap-2 rounded-full bg-[#25D366] px-6 py-2.5 text-xs font-black text-white shadow hover:bg-[#1ebe5d]"

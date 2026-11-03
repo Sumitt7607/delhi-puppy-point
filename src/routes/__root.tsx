@@ -84,7 +84,7 @@ const localBusinessSchema = {
   image: "https://www.delhipuppypoint.co.in/favicon.svg",
   description:
     "Delhi NCR's #1 verified purebred puppy store. KCI registered, vet-certified healthy puppies for sale with doorstep delivery in Delhi, Gurgaon, Noida, Faridabad, and Ghaziabad.",
-  telephone: "+91-9870166623",
+  telephone: "+91-9311131742",
   priceRange: "₹₹",
   currenciesAccepted: "INR",
   paymentAccepted: "Cash, UPI, Credit Card, Debit Card, Net Banking",
@@ -126,7 +126,7 @@ const localBusinessSchema = {
     bestRating: "5",
     worstRating: "1",
   },
-  sameAs: ["https://wa.me/919870166623"],
+  sameAs: ["https://wa.me/919311131742"],
 };
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({

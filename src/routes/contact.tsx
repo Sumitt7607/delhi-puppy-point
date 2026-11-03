@@ -32,11 +32,11 @@ const contactPageSchema = {
   mainEntity: {
     "@type": "PetStore",
     name: "Delhi Puppy Point",
-    telephone: "+91-9870166623",
+    telephone: "+91-9311131742",
     email: "info@delhipuppypoint.com",
     contactPoint: {
       "@type": "ContactPoint",
-      telephone: "+91-9870166623",
+      telephone: "+91-9311131742",
       contactType: "customer service",
       areaServed: "IN",
       availableLanguage: ["Hindi", "English"],
@@ -51,7 +51,7 @@ export const Route = createFileRoute("/contact")({
       {
         name: "description",
         content:
-          "Contact Delhi Puppy Point for puppy inquiries, live WhatsApp video calls, and kennel visit appointments in South Delhi and Gurugram. Call +91 98701 66623.",
+          "Contact Delhi Puppy Point for puppy inquiries, live WhatsApp video calls, and kennel visit appointments in South Delhi and Gurugram. Call +91 93111 31742.",
       },
       {
         name: "keywords",
@@ -98,7 +98,7 @@ function Contact() {
     setSubmitted(true);
   };
 
-  const whatsappInquiryUrl = `https://wa.me/919870166623?text=${encodeURIComponent(
+  const whatsappInquiryUrl = `https://wa.me/919311131742?text=${encodeURIComponent(
     `Hello Delhi Puppy Point, my name is ${formData.name || "Pet Lover"} from ${formData.city}. I am interested in inquiring about ${formData.breed} (${formData.gender} preference, living in ${formData.housing}). Note: ${formData.message || "Please share live videos and pricing."}`
   )}`;
 
@@ -133,7 +133,7 @@ function Contact() {
 
             <div className="mt-6 space-y-4">
               <a
-                href="https://wa.me/919870166623?text=Hello%20Delhi%20Puppy%20Point%2C%20I%20want%20to%20inquire%20about%20puppies."
+                href="https://wa.me/919311131742?text=Hello%20Delhi%20Puppy%20Point%2C%20I%20want%20to%20inquire%20about%20puppies."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-4 rounded-2xl bg-[#25D366]/10 border border-[#25D366]/30 p-4 transition-all hover:bg-[#25D366]/20"
@@ -148,7 +148,7 @@ function Contact() {
               </a>
 
               <a
-                href="tel:+919870166623"
+                href="tel:+919311131742"
                 className="flex items-center gap-4 rounded-2xl bg-pink-soft border border-border/80 p-4 transition-all hover:bg-pink-soft/80"
               >
                 <div className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-pink-deep text-white shadow-sm">
@@ -156,7 +156,7 @@ function Contact() {
                 </div>
                 <div>
                   <p className="font-display text-sm font-extrabold text-ink">Direct Call / Helpline</p>
-                  <p className="text-xs font-bold text-pink-deep">+91 98701 66623</p>
+                  <p className="text-xs font-bold text-pink-deep">+91 93111 31742</p>
                 </div>
               </a>
 
@@ -253,7 +253,7 @@ function Contact() {
                     type="tel"
                     value={formData.phone}
                     onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                    placeholder="e.g. +91 98701 66623"
+                    placeholder="e.g. +91 93111 31742"
                     className="w-full rounded-xl border border-input bg-background px-4 py-2.5 text-xs outline-none focus:border-pink-deep focus:ring-1 focus:ring-pink-deep"
                   />
                 </div>
