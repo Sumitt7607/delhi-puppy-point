@@ -15,11 +15,20 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/80 bg-background/95 backdrop-blur-md">
+      {/* Christmas Festive Announcement Strip */}
+      <div className="bg-gradient-to-r from-red-700 via-emerald-800 to-red-700 px-3 py-1.5 text-center text-[11px] sm:text-xs font-bold tracking-wide text-white shadow-sm">
+        <span className="inline-flex items-center justify-center gap-1.5 flex-wrap">
+          <span>🎄</span>
+          <span>Merry Christmas! Gift Your Family a Certified Purebred Puppy</span>
+          <span className="hidden sm:inline text-amber-200">· Free Holiday Starter Kit & Same-Day AC Delivery 🎁</span>
+        </span>
+      </div>
 
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3">
         <Link to="/" className="flex items-center gap-2.5 group">
-          <span className="grid h-11 w-11 place-items-center rounded-2xl bg-gradient-to-tr from-pink-deep to-pink text-white shadow-md transition-transform group-hover:scale-105">
+          <span className="relative grid h-11 w-11 place-items-center rounded-2xl bg-gradient-to-tr from-red-600 to-emerald-600 text-white shadow-md transition-transform group-hover:scale-105">
             <Dog className="h-6 w-6" />
+            <span aria-hidden="true" className="absolute -top-2 -right-1.5 text-sm drop-shadow">🎅</span>
           </span>
 
           <span className="leading-tight">

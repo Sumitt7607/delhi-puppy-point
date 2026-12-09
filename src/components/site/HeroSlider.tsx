@@ -64,32 +64,32 @@ export function HeroSlider() {
       onTouchStart={handleTouchStart}
       onTouchEnd={handleTouchEnd}
     >
-      {/* Top Diwali Decorative Garland Ribbon Border */}
-      <div className="absolute top-0 left-0 right-0 z-30 h-1 bg-gradient-to-r from-amber-500 via-yellow-400 to-amber-500 shadow-[0_0_12px_rgba(245,158,11,0.9)]" />
+      {/* Top Christmas Decorative Garland Ribbon Border */}
+      <div className="absolute top-0 left-0 right-0 z-30 h-1.5 bg-gradient-to-r from-red-600 via-emerald-500 to-amber-400 shadow-[0_0_12px_rgba(220,38,38,0.85)]" />
 
-      {/* Diwali Decoration Ribbon - Top Left End */}
+      {/* Christmas Decoration Ribbon - Top Left End */}
       <div className="absolute top-2 left-2 sm:top-3.5 sm:left-5 z-30 flex flex-col items-start select-none pointer-events-none">
-        <div className="relative flex items-center gap-1 sm:gap-1.5 rounded-full border border-amber-300/60 bg-gradient-to-r from-amber-600 via-orange-600 to-amber-700 px-2.5 py-1 sm:px-3.5 sm:py-1.5 text-[10px] sm:text-xs font-black uppercase tracking-wider text-white shadow-[0_4px_16px_rgba(217,119,6,0.65)] backdrop-blur-md">
-          <span className="text-xs sm:text-sm animate-pulse">🪔</span>
-          <span className="font-extrabold tracking-wide drop-shadow">Shubh Deepavali</span>
+        <div className="relative flex items-center gap-1 sm:gap-1.5 rounded-full border border-amber-200/70 bg-gradient-to-r from-red-700 via-red-600 to-emerald-700 px-2.5 py-1 sm:px-3.5 sm:py-1.5 text-[10px] sm:text-xs font-black uppercase tracking-wider text-white shadow-[0_4px_16px_rgba(185,28,28,0.65)] backdrop-blur-md">
+          <span className="text-xs sm:text-sm animate-twinkle">🎄</span>
+          <span className="font-extrabold tracking-wide drop-shadow">Merry Christmas</span>
         </div>
-        {/* Decorative hanging diya tassel */}
+        {/* Decorative hanging ornament tassel */}
         <div className="ml-3 sm:ml-4 flex flex-col items-center">
-          <div className="h-2.5 sm:h-3.5 w-0.5 bg-gradient-to-b from-amber-400 to-yellow-300 shadow-[0_0_6px_rgba(251,191,36,0.9)]" />
-          <span className="text-[11px] sm:text-xs drop-shadow-[0_0_8px_rgba(245,158,11,1)]">🏮</span>
+          <div className="h-2.5 sm:h-3.5 w-0.5 bg-gradient-to-b from-amber-300 to-red-400 shadow-[0_0_6px_rgba(251,191,36,0.9)]" />
+          <span className="text-[11px] sm:text-xs drop-shadow-[0_0_8px_rgba(248,113,113,0.95)]">🔔</span>
         </div>
       </div>
 
-      {/* Diwali Decoration Ribbon - Top Right End */}
+      {/* Christmas Decoration Ribbon - Top Right End */}
       <div className="absolute top-2 right-2 sm:top-3.5 sm:right-5 z-30 flex flex-col items-end select-none pointer-events-none">
-        <div className="relative flex items-center gap-1 sm:gap-1.5 rounded-full border border-amber-300/60 bg-gradient-to-r from-orange-600 via-amber-600 to-yellow-600 px-2.5 py-1 sm:px-3.5 sm:py-1.5 text-[10px] sm:text-xs font-black uppercase tracking-wider text-white shadow-[0_4px_16px_rgba(217,119,6,0.65)] backdrop-blur-md">
-          <span className="font-extrabold tracking-wide drop-shadow">Diwali Dhamaka</span>
-          <Sparkles className="h-3 w-3 sm:h-3.5 sm:w-3.5 text-yellow-200 animate-pulse" />
+        <div className="relative flex items-center gap-1 sm:gap-1.5 rounded-full border border-emerald-200/70 bg-gradient-to-r from-emerald-700 via-emerald-600 to-red-700 px-2.5 py-1 sm:px-3.5 sm:py-1.5 text-[10px] sm:text-xs font-black uppercase tracking-wider text-white shadow-[0_4px_16px_rgba(5,150,105,0.6)] backdrop-blur-md">
+          <span className="font-extrabold tracking-wide drop-shadow">Holiday Special</span>
+          <Sparkles className="h-3 w-3 sm:h-3.5 sm:w-3.5 text-amber-200 animate-pulse" />
         </div>
-        {/* Decorative hanging diya tassel */}
+        {/* Decorative hanging gift tassel */}
         <div className="mr-3 sm:mr-4 flex flex-col items-center">
-          <div className="h-2.5 sm:h-3.5 w-0.5 bg-gradient-to-b from-amber-400 to-yellow-300 shadow-[0_0_6px_rgba(251,191,36,0.9)]" />
-          <span className="text-[11px] sm:text-xs drop-shadow-[0_0_8px_rgba(245,158,11,1)]">🪔</span>
+          <div className="h-2.5 sm:h-3.5 w-0.5 bg-gradient-to-b from-amber-300 to-emerald-400 shadow-[0_0_6px_rgba(52,211,153,0.9)]" />
+          <span className="text-[11px] sm:text-xs drop-shadow-[0_0_8px_rgba(251,191,36,0.95)]">🎁</span>
         </div>
       </div>
 
@@ -111,8 +111,9 @@ export function HeroSlider() {
 
           {/* Deep cinematic overlays for maximum text legibility on all devices */}
           <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/70 to-black/35 sm:bg-gradient-to-r sm:from-black/90 sm:via-black/60 sm:to-black/25" />
-          {/* Warm Diwali golden ambient ember glow */}
-          <div className="absolute top-0 right-0 h-72 w-72 rounded-full bg-amber-500/10 blur-3xl pointer-events-none" />
+          {/* Warm Christmas crimson & evergreen ambient glow */}
+          <div className="absolute top-0 right-0 h-72 w-72 rounded-full bg-red-600/15 blur-3xl pointer-events-none" />
+          <div className="absolute bottom-10 left-10 h-56 w-56 rounded-full bg-emerald-500/10 blur-3xl pointer-events-none" />
           <div className="absolute bottom-0 left-0 right-0 h-36 bg-gradient-to-t from-black/80 to-transparent pointer-events-none" />
 
           {/* Hero Content - Responsive padding ensuring clearance below top ribbons */}

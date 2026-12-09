@@ -171,8 +171,8 @@ function Index() {
       <section className="paw-bg py-16">
         <div className="mx-auto max-w-7xl px-4">
           <div className="text-center max-w-3xl mx-auto">
-            <span className="inline-flex items-center gap-1 rounded-full bg-lime/40 px-3.5 py-1 text-xs font-extrabold uppercase text-ink">
-              <Sparkles className="h-3.5 w-3.5 text-lime-dark" /> Available Litters in Delhi NCR
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-red-200 bg-gradient-to-r from-red-50 via-amber-50 to-emerald-50 px-3.5 py-1 text-xs font-extrabold uppercase text-red-700 shadow-xs">
+              <span>🎄</span> Christmas & Holiday Litters in Delhi NCR <span>🎁</span>
             </span>
             <h2 className="mt-2 font-display text-3xl sm:text-4xl lg:text-5xl font-black text-ink tracking-tight">
               Healthy & Certified Puppies for Sale

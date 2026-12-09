@@ -4,6 +4,7 @@ import { Dog, Heart, Mail, MapPin, MessageCircle, Phone, ShieldCheck } from "luc
 export function Footer() {
   return (
     <footer className="mt-20 bg-ink text-background pb-16 md:pb-0">
+      <div className="h-1.5 w-full bg-gradient-to-r from-red-600 via-emerald-600 to-amber-400" />
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:grid-cols-2 lg:grid-cols-4">
         {/* Brand Col */}
         <div className="space-y-4">
@@ -81,7 +82,7 @@ export function Footer() {
       </div>
 
       <div className="border-t border-background/15 py-5 text-center text-xs text-background/60">
-        <p>© {new Date().getFullYear()} Delhi Puppy Point. All rights reserved. Serving Delhi, Gurugram, Noida, Faridabad & Ghaziabad with certified love.</p>
+        <p>© {new Date().getFullYear()} Delhi Puppy Point. All rights reserved. Wishing Delhi, Gurugram, Noida, Faridabad & Ghaziabad a Merry Christmas! 🎄🐾</p>
       </div>
     </footer>
   );
